@@ -1,0 +1,96 @@
+1
+00:00:00,000 --> 00:00:03,000
+Admin paneli görüntüleme testi başlıyor
+
+2
+00:00:00,008 --> 00:00:03,008
+Admin olarak giriş yapılıyor
+
+3
+00:00:01,770 --> 00:00:04,770
+Admin paneline yönlendirme kontrol ediliyor
+
+4
+00:00:02,736 --> 00:00:05,736
+Sekme butonları kontrol ediliyor
+
+5
+00:00:02,760 --> 00:00:05,760
+Admin paneli başarıyla yüklendi
+
+6
+00:00:02,844 --> 00:00:05,844
+Kullanıcı listesi görüntüleme testi başlıyor
+
+7
+00:00:02,851 --> 00:00:05,851
+Admin olarak giriş yapılıyor
+
+8
+00:00:03,944 --> 00:00:06,944
+Kullanıcılar sekmesine tıklanıyor
+
+9
+00:00:04,707 --> 00:00:07,707
+Kullanıcı tablosu kontrol ediliyor
+
+10
+00:00:04,741 --> 00:00:07,741
+Kullanıcı kayıtları kontrol ediliyor
+
+11
+00:00:04,764 --> 00:00:07,764
+Kullanıcı listesi başarıyla görüntülendi
+
+12
+00:00:04,813 --> 00:00:07,813
+Raporlar ve istatistikler görüntüleme testi başlıyor
+
+13
+00:00:04,824 --> 00:00:07,824
+Admin olarak giriş yapılıyor
+
+14
+00:00:05,828 --> 00:00:08,828
+Raporlar sekmesine tıklanıyor
+
+15
+00:00:07,366 --> 00:00:10,366
+İstatistik kartları kontrol ediliyor
+
+16
+00:00:07,487 --> 00:00:10,487
+Doktor istatistikleri kontrol ediliyor
+
+17
+00:00:07,536 --> 00:00:10,536
+Günlük randevu grafiği kontrol ediliyor
+
+18
+00:00:07,578 --> 00:00:10,578
+Raporlar ve istatistikler başarıyla görüntülendi
+
+19
+00:00:07,659 --> 00:00:10,659
+Sekmeler arası geçiş testi başlıyor
+
+20
+00:00:07,670 --> 00:00:10,670
+Admin olarak giriş yapılıyor
+
+21
+00:00:08,710 --> 00:00:11,710
+Kullanıcılar sekmesinin aktif olduğu kontrol ediliyor
+
+22
+00:00:09,084 --> 00:00:12,084
+Raporlar sekmesine geçiliyor
+
+23
+00:00:09,191 --> 00:00:12,191
+Tekrar Kullanıcılar sekmesine geçiliyor
+
+24
+00:00:09,297 --> 00:00:12,297
+Sekmeler arası geçiş başarıyla tamamlandı
+

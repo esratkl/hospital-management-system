@@ -1,0 +1,72 @@
+1
+00:00:00,000 --> 00:00:03,000
+Hasta randevu alma akışı başlıyor
+
+2
+00:00:00,015 --> 00:00:03,015
+Hasta olarak giriş yapılıyor
+
+3
+00:00:01,350 --> 00:00:04,350
+Hasta paneline yönlendirme kontrol ediliyor
+
+4
+00:00:01,819 --> 00:00:04,819
+Hasta paneli başarıyla yüklendi
+
+5
+00:00:01,835 --> 00:00:04,835
+Doktor listesi görüntüleniyor
+
+6
+00:00:01,848 --> 00:00:04,848
+İlk doktor seçiliyor
+
+7
+00:00:01,960 --> 00:00:04,960
+Doktor başarıyla seçildi
+
+8
+00:00:01,974 --> 00:00:04,974
+Randevu formu doldruluyor
+
+9
+00:00:02,626 --> 00:00:05,626
+Randevu oluşturma butonuna tıklanıyor
+
+10
+00:00:02,724 --> 00:00:05,724
+Randevularım listesi kontrol ediliyor
+
+11
+00:00:02,753 --> 00:00:05,753
+Randevu başarıyla oluşturuldu ve listeye eklendi
+
+12
+00:00:02,835 --> 00:00:05,835
+Geçmiş tarihte randevu alma testi başlıyor
+
+13
+00:00:02,847 --> 00:00:05,847
+Hasta olarak giriş yapılıyor
+
+14
+00:00:04,267 --> 00:00:07,267
+Hasta paneli yüklendi
+
+15
+00:00:04,281 --> 00:00:07,281
+Doktor seçiliyor
+
+16
+00:00:04,476 --> 00:00:07,476
+Geçmiş bir tarih giriliyor
+
+17
+00:00:05,126 --> 00:00:08,126
+Randevu oluşturma deneniyor
+
+18
+00:00:05,218 --> 00:00:08,218
+Geçmiş tarih testi tamamlandı
+

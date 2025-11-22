@@ -1,0 +1,178 @@
+.tabs {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 30px;
+}
+
+.tab {
+    padding: 12px 24px;
+    background: white;
+    border: 2px solid #e0e0e0;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: 500;
+    transition: all 0.3s;
+}
+
+.tab:hover {
+    border-color: #667eea;
+}
+
+.tab.active {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    border-color: #667eea;
+}
+
+.users-table {
+    overflow-x: auto;
+}
+
+.role-badge {
+    display: inline-block;
+    padding: 4px 12px;
+    border-radius: 12px;
+    font-size: 12px;
+    font-weight: 600;
+    text-transform: uppercase;
+}
+
+.role-patient {
+    background: #e3f2fd;
+    color: #1976d2;
+}
+
+.role-doctor {
+    background: #f3e5f5;
+    color: #7b1fa2;
+}
+
+.role-admin {
+    background: #fff3e0;
+    color: #e65100;
+}
+
+.reports-container {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.doctor-stats {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 20px;
+}
+
+.doctor-stat-item {
+    padding: 20px;
+    background: #f9f9f9;
+    border-radius: 12px;
+    border-left: 4px solid #667eea;
+}
+
+.doctor-stat-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 16px;
+}
+
+.doctor-stat-header h3 {
+    margin: 0;
+    color: #333;
+    font-size: 18px;
+}
+
+.branch-badge {
+    background: #667eea;
+    color: white;
+    padding: 4px 12px;
+    border-radius: 12px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.doctor-stat-details {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+}
+
+.stat-item {
+    display: flex;
+    justify-content: space-between;
+    padding: 8px;
+    background: white;
+    border-radius: 8px;
+}
+
+.stat-label {
+    color: #666;
+    font-size: 14px;
+}
+
+.stat-value {
+    color: #333;
+    font-weight: 600;
+}
+
+.daily-chart {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-around;
+    height: 200px;
+    padding: 20px;
+    background: #f9f9f9;
+    border-radius: 12px;
+}
+
+.chart-bar {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+}
+
+.bar {
+    width: 60px;
+    background: linear-gradient(180deg, #667eea 0%, #764ba2 100%);
+    border-radius: 8px 8px 0 0;
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    padding-top: 8px;
+    transition: all 0.3s;
+    position: relative;
+}
+
+.bar:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 4px 12px rgba(102, 126, 234, 0.3);
+}
+
+.bar-value {
+    color: white;
+    font-weight: 600;
+    font-size: 14px;
+}
+
+.bar-label {
+    font-size: 12px;
+    color: #666;
+    text-align: center;
+}
+
+@media (max-width: 768px) {
+    .doctor-stats {
+        grid-template-columns: 1fr;
+    }
+
+    .daily-chart {
+        overflow-x: auto;
+    }
+
+    .chart-bar {
+        min-width: 80px;
+    }
+}

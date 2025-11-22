@@ -1,0 +1,68 @@
+1
+00:00:00,000 --> 00:00:03,000
+Doktor randevu görüntüleme akışı başlıyor
+
+2
+00:00:00,019 --> 00:00:03,019
+Doktor olarak giriş yapılıyor
+
+3
+00:00:01,459 --> 00:00:04,459
+Doktor paneline yönlendirme kontrol ediliyor
+
+4
+00:00:02,316 --> 00:00:05,316
+Doktor paneli başarıyla yüklendi
+
+5
+00:00:02,336 --> 00:00:05,336
+İstatistik kartları kontrol ediliyor
+
+6
+00:00:02,379 --> 00:00:05,379
+Randevular bölümü kontrol ediliyor
+
+7
+00:00:02,415 --> 00:00:05,415
+Randevu tablosu görüntüleniyor
+
+8
+00:00:02,457 --> 00:00:05,457
+Doktor randevu görüntüleme testi tamamlandı
+
+9
+00:00:02,530 --> 00:00:05,530
+Doktor adı görüntüleme testi başlıyor
+
+10
+00:00:02,537 --> 00:00:05,537
+Doktor olarak giriş yapılıyor
+
+11
+00:00:03,576 --> 00:00:06,576
+Navigasyonda doktor adı kontrol ediliyor
+
+12
+00:00:03,928 --> 00:00:06,928
+Doktor adı başarıyla görüntülendi
+
+13
+00:00:03,983 --> 00:00:06,983
+Doktor çıkış yapma testi başlıyor
+
+14
+00:00:03,991 --> 00:00:06,991
+Doktor olarak giriş yapılıyor
+
+15
+00:00:05,413 --> 00:00:08,413
+Çıkış butonuna tıklanıyor
+
+16
+00:00:05,502 --> 00:00:08,502
+Login sayfasına yönlendirme kontrol ediliyor
+
+17
+00:00:05,527 --> 00:00:08,527
+Çıkış işlemi başarıyla tamamlandı
+

@@ -1,0 +1,216 @@
+# Hospital Management System - Technical Documentation
+
+## Project Overview
+Full-stack hospital management system with Rails 8 API backend and React + Vite frontend. Features JWT authentication, role-based access control, and comprehensive appointment management.
+
+## Architecture
+
+### Backend Stack
+- Ruby on Rails 8 (API-only)
+- PostgreSQL 16 database
+- Custom JWT authentication with BCrypt
+- RESTful JSON API design
+
+### Frontend Stack
+- React 18 with Vite build tool
+- React Router DOM for routing
+- Axios for HTTP requests
+- Context API for state management
+
+## Database Schema
+
+### Tables
+1. **users** - id, name, email, password_digest, role (0=patient, 1=doctor, 2=admin)
+2. **doctors** - id, user_id, branch, available_times (jsonb)
+3. **patients** - id, user_id, birthdate, phone
+4. **appointments** - id, doctor_id, patient_id, start_time, end_time, status (0=pending, 1=confirmed, 2=cancelled, 3=completed)
+
+### Relationships
+- User has_one doctor_profile (Doctor)
+- User has_one patient_profile (Patient)
+- Doctor has_many appointments
+- Patient has_many appointments
+
+## API Endpoints
+
+### Authentication
+- POST /register - Create user account
+- POST /login - Authenticate and get JWT token
+- GET /profile - Get current user profile
+
+### Doctors
+- GET /doctors - List all doctors
+- GET /doctors/:id/available - Get available time slots
+
+### Appointments
+- POST /appointments - Create appointment (patient only)
+- GET /appointments - List appointments (role-based)
+
+### Admin (Admin Only)
+- GET /admin/users - List all users
+- GET /admin/appointments - List all appointments
+- GET /admin/reports - Get statistics (total, doctor stats, daily graph, status breakdown)
+
+## Authentication & Authorization
+
+### JWT Implementation
+- Custom JWT with 24-hour expiration
+- Token stored in localStorage
+- Automatic injection via Axios interceptors
+- BCrypt password hashing
+
+### Roles & Permissions
+1. **Patient** - Book appointments, view own appointments
+2. **Doctor** - View own appointments, see patient details
+3. **Admin** - Manage users, view all data, access reports
+
+## Testing Strategy
+
+### Backend Testing (TDD)
+**RSpec Tests:**
+- Model tests: Validations, associations, business logic
+- Request tests: API endpoints, authentication, authorization
+- Coverage: 36/37 tests passing (97.3%)
+
+**Cucumber BDD:**
+- Gherkin scenarios in Turkish
+- Patient appointment booking flow
+- Doctor appointment viewing flow
+- Admin statistics viewing flow
+
+Commands:
+```bash
+bundle exec rspec
+bundle exec cucumber
+```
+
+### Frontend Testing (E2E)
+**Cypress Tests:**
+- Patient flow: Login → Select doctor → Book appointment
+- Doctor flow: Login → View appointments
+- Admin flow: Login → View users → View reports
+- Automatic video recording in headless mode
+
+Commands:
+```bash
+npm run cypress:open  # Interactive
+npm run cypress:run   # Headless with video
+```
+
+## PostgreSQL Configuration
+
+### Database Settings
+```yaml
+adapter: postgresql
+username: postgres
+password: 1234
+host: localhost
+port: 5432
+```
+
+### Databases
+- Development: hospital_management_system_development
+- Test: hospital_management_system_test
+- Production: hospital_management_system_production
+
+### Setup Commands
+```bash
+rails db:create
+rails db:migrate
+rails db:seed
+```
+
+## Getting Started
+
+### Backend Setup
+```bash
+cd backend
+bundle install
+rails db:create db:migrate db:seed
+rails server -p 3000
+```
+Runs on: http://localhost:3000
+
+### Frontend Setup
+```bash
+cd frontend
+npm install
+npm run dev
+```
+Runs on: http://localhost:5173
+
+## Demo Accounts
+- **Patient:** ayse@example.com / password123
+- **Doctor:** ahmet@example.com / password123
+- **Admin:** admin@example.com / password123
+
+## Key Features
+
+### Patient Features
+- View all doctors with specialties
+- Check doctor availability
+- Book appointments (future dates only)
+- View own appointments with status
+
+### Doctor Features
+- View all appointments
+- See patient details (name, email, phone)
+- Statistics dashboard (total, pending, confirmed, completed)
+
+### Admin Features
+- User management (list all users with roles)
+- Appointment management (view all with filters)
+- Comprehensive reports:
+  - Total appointment count
+  - Doctor-based statistics
+  - Daily appointment graph (30 days)
+  - Status breakdown
+
+## Security Features
+- BCrypt password hashing
+- JWT token authentication
+- Role-based access control
+- Protected API endpoints
+- CORS configuration
+- SQL injection prevention
+
+## Dependencies
+
+### Backend
+- rails, pg, bcrypt, jwt
+- rspec-rails, factory_bot_rails, faker
+- cucumber-rails, shoulda-matchers
+- database_cleaner
+
+### Frontend
+- react, react-router-dom, axios
+- vite
+- cypress
+
+## Project Structure
+```
+hospital_management_system/
+├── backend/
+│   ├── app/controllers/api/
+│   ├── app/models/
+│   ├── app/lib/json_web_token.rb
+│   ├── spec/ (RSpec tests)
+│   └── features/ (Cucumber BDD)
+└── frontend/
+    ├── src/components/
+    ├── src/context/AuthContext.jsx
+    ├── src/services/api.js
+    └── cypress/ (E2E tests)
+```
+
+## Development Workflow
+1. Write failing test (TDD)
+2. Implement feature
+3. Run tests
+4. Refactor
+5. E2E testing with Cypress
+
+## Tech Stack Summary
+**Backend:** Rails 8 + PostgreSQL + JWT + RSpec + Cucumber
+**Frontend:** React 18 + Vite + Axios + Cypress
+**Testing:** TDD (RSpec) + BDD (Cucumber) + E2E (Cypress)

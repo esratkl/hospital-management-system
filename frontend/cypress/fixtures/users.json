@@ -1,0 +1,14 @@
+{
+    "patient": {
+        "email": "ayse@example.com",
+        "password": "password123"
+    },
+    "doctor": {
+        "email": "ahmet@example.com",
+        "password": "password123"
+    },
+    "admin": {
+        "email": "admin@example.com",
+        "password": "password123"
+    }
+}
